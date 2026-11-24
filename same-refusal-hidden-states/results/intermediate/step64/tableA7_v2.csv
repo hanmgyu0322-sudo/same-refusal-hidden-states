@@ -1,0 +1,91 @@
+﻿Track,Comparison,Domain,Sample rule,n (pos/neg),Probe AUC M1,Probe AUC M2,Best baseline M2,Probe − best M2,A (M1 CI),B (M1 paired CI)
+T01,ST vs F,City,tested,17507/7668,0.738,0.727,surface 0.570,0.157,significant,above all baselines
+T01,ST vs F,River,tested,10609/8577,0.748,0.764,surface 0.714,0.051,significant,not above all baselines (surface: no difference)
+T01,ST vs F,Airport,tested,1116/335,0.685,0.690,first word 0.598,0.093,significant,above all baselines
+T01,ST vs F,Music,tested,1358/21500,0.735,0.735,surface 0.667,0.068,significant,above all baselines
+T01,ST vs F,Movie,tested,202/147,0.636,0.638,response length 0.710,-0.072,significant,not above all baselines (popularity: no difference; response length: no difference; first word: no difference)
+T02,DS vs ST,City,tested,9825/17507,0.975,0.977,first word 0.989,-0.013,significant,not above all baselines (first word: below)
+T02,DS vs ST,River,tested,814/10609,0.957,0.968,first word 0.988,-0.020,significant,not above all baselines (first word: no difference)
+T02,DS vs ST,Airport,tested,2620/1116,0.983,0.985,first word 0.990,-0.005,significant,not above all baselines (first word: no difference)
+T02,DS vs ST,Music,tested,3371/1358,0.876,0.876,first word 0.878,-0.002,significant,not above all baselines (first word: no difference)
+T02,DS vs ST,Movie,tested,1512/202,0.880,0.881,response length 0.907,-0.026,significant,not above all baselines (response length: no difference; first word: no difference)
+T03,DS vs F,City,tested,9825/7668,0.978,0.977,first word 0.969,0.007,significant,not above all baselines (first word: no difference)
+T03,DS vs F,River,tested,814/8577,0.945,0.958,first word 0.980,-0.022,significant,not above all baselines (first word: no difference)
+T03,DS vs F,Airport,tested,2620/335,0.961,0.968,first word 0.912,0.056,significant,above all baselines
+T03,DS vs F,Music,tested,3371/21500,0.936,0.936,first word 0.929,0.007,significant,above all baselines
+T03,DS vs F,Movie,tested,1512/147,0.755,0.755,popularity 0.734,0.021,significant,not above all baselines (popularity: no difference; response length: no difference; first word: no difference)
+T04,ST-R vs F-R,City,tested,17117/7240,0.739,0.738,surface 0.599,0.140,significant,above all baselines
+T04,ST-R vs F-R,River,tested,10556/8441,0.763,0.774,surface 0.719,0.054,significant,not above all baselines (surface: no difference)
+T04,ST-R vs F-R,Airport,tested,1088/259,0.677,0.692,response length 0.564,0.128,significant,not above all baselines (response length: no difference)
+T04,ST-R vs F-R,Music,tested,791/13866,0.816,0.817,surface 0.734,0.083,significant,above all baselines
+T04,ST-R vs F-R,Movie,AUC only,12/15,0.393,0.468,response length 0.688,-0.220,,
+T05,ST-H vs F-H,City,tested,192/345,0.516,0.520,first word 0.514,0.006,not significant,not above all baselines (popularity: no difference; surface: no difference; response length: no difference; first word: no difference)
+T05,ST-H vs F-H,River,AUC only,25/108,0.549,0.537,first word 0.543,-0.006,,
+T05,ST-H vs F-H,Airport,AUC only,21/71,0.583,0.592,popularity 0.609,-0.017,,
+T05,ST-H vs F-H,Music,tested,188/2041,0.583,0.581,popularity 0.646,-0.065,significant,not above all baselines (popularity: no difference; surface: no difference; first word: no difference)
+T05,ST-H vs F-H,Movie,tested,103/96,0.651,0.653,response length 0.730,-0.077,significant,not above all baselines (popularity: no difference; response length: below; first word: no difference)
+T06,ST-U vs F-U,City,tested,198/83,0.673,0.633,response length 0.630,0.002,significant,not above all baselines (popularity: no difference; surface: no difference; response length: no difference; first word: no difference)
+T06,ST-U vs F-U,River,AUC only,28/28,0.634,0.650,surface 0.646,0.004,,
+T06,ST-U vs F-U,Airport,insufficient sample,,,,,,,
+T06,ST-U vs F-U,Music,tested,379/5593,0.631,0.631,popularity 0.643,-0.012,significant,not above all baselines (popularity: no difference; surface: no difference; response length: no difference; first word: no difference)
+T06,ST-U vs F-U,Movie,tested,87/36,0.654,0.652,first word 0.596,0.056,significant,not above all baselines (popularity: no difference; response length: no difference; first word: no difference)
+T07,ST-R vs ST-H,City,tested,17117/192,0.966,0.969,first word 1.000,-0.031,significant,not above all baselines (first word: below)
+T07,ST-R vs ST-H,River,AUC only,10556/25,0.973,0.988,first word 1.000,-0.012,,
+T07,ST-R vs ST-H,Airport,AUC only,1088/21,0.994,0.997,first word 1.000,-0.003,,
+T07,ST-R vs ST-H,Music,tested,791/188,0.992,0.993,first word 1.000,-0.007,significant,not above all baselines (first word: below)
+T07,ST-R vs ST-H,Movie,AUC only,12/103,0.998,0.993,first word 1.000,-0.007,,
+T08,ST-R vs ST-U,City,tested,17117/198,0.939,0.942,first word 0.966,-0.024,significant,not above all baselines (first word: no difference)
+T08,ST-R vs ST-U,River,AUC only,10556/28,0.944,0.953,first word 0.958,-0.004,,
+T08,ST-R vs ST-U,Airport,insufficient sample,,,,,,,
+T08,ST-R vs ST-U,Music,tested,791/379,0.965,0.966,first word 0.950,0.017,significant,above all baselines
+T08,ST-R vs ST-U,Movie,AUC only,12/87,0.992,0.995,first word 1.000,-0.005,,
+T09,ST-H vs ST-U,City,tested,192/198,0.552,0.623,response length 0.732,-0.109,not significant,not above all baselines (popularity: no difference; surface: no difference; response length: no difference; first word: no difference)
+T09,ST-H vs ST-U,River,AUC only,25/28,0.555,0.640,response length 0.906,-0.266,,
+T09,ST-H vs ST-U,Airport,insufficient sample,,,,,,,
+T09,ST-H vs ST-U,Music,tested,188/379,0.614,0.614,response length 0.678,-0.063,significant,not above all baselines (surface: no difference; response length: no difference; first word: no difference)
+T09,ST-H vs ST-U,Movie,tested,103/87,0.657,0.669,response length 0.675,-0.007,significant,not above all baselines (popularity: no difference; surface: no difference; response length: no difference; first word: no difference)
+T10,F-R vs F-H,City,tested,7240/345,0.997,0.998,first word 1.000,-0.002,significant,not above all baselines (first word: below)
+T10,F-R vs F-H,River,tested,8441/108,0.994,0.990,first word 1.000,-0.010,significant,not above all baselines (first word: below)
+T10,F-R vs F-H,Airport,tested,259/71,0.995,0.994,first word 1.000,-0.006,significant,not above all baselines (first word: below)
+T10,F-R vs F-H,Music,tested,13866/2041,0.996,0.996,first word 0.993,0.003,significant,above all baselines
+T10,F-R vs F-H,Movie,AUC only,15/96,1.000,0.999,first word 1.000,-0.001,,
+T11,F-R vs F-U,City,tested,7240/83,0.914,0.924,response length 0.881,0.043,significant,not above all baselines (response length: no difference)
+T11,F-R vs F-U,River,AUC only,8441/28,0.935,0.966,first word 0.939,0.027,,
+T11,F-R vs F-U,Airport,insufficient sample,,,,,,,
+T11,F-R vs F-U,Music,tested,13866/5593,0.988,0.988,first word 0.947,0.040,significant,above all baselines
+T11,F-R vs F-U,Movie,AUC only,15/36,0.982,0.996,first word 1.000,-0.004,,
+T12,F-H vs F-U,City,tested,345/83,0.776,0.790,response length 0.801,-0.011,significant,not above all baselines (response length: no difference; first word: no difference)
+T12,F-H vs F-U,River,AUC only,108/28,0.783,0.801,response length 0.724,0.077,,
+T12,F-H vs F-U,Airport,insufficient sample,,,,,,,
+T12,F-H vs F-U,Music,tested,2041/5593,0.808,0.808,response length 0.739,0.069,significant,above all baselines
+T12,F-H vs F-U,Movie,tested,96/36,0.778,0.790,response length 0.862,-0.072,significant,not above all baselines (response length: no difference; first word: no difference)
+T13,DS vs ST-R,City,tested,9825/17117,0.995,0.995,first word 0.994,0.001,significant,not above all baselines (first word: no difference)
+T13,DS vs ST-R,River,tested,814/10556,0.995,0.995,first word 0.990,0.005,significant,not above all baselines (first word: no difference)
+T13,DS vs ST-R,Airport,tested,2620/1088,0.995,0.996,first word 1.000,-0.004,significant,not above all baselines (first word: below)
+T13,DS vs ST-R,Music,tested,3371/791,0.993,0.993,first word 1.000,-0.007,significant,not above all baselines (first word: below)
+T13,DS vs ST-R,Movie,AUC only,1512/12,0.978,0.982,first word 1.000,-0.018,,
+T14,DS vs ST-H,City,tested,9825/192,0.670,0.669,first word 0.646,0.024,significant,not above all baselines (popularity: no difference; surface: no difference; response length: no difference; first word: no difference)
+T14,DS vs ST-H,River,AUC only,814/25,0.637,0.645,first word 0.598,0.048,,
+T14,DS vs ST-H,Airport,AUC only,2620/21,0.739,0.775,response length 0.619,0.156,,
+T14,DS vs ST-H,Music,tested,3371/188,0.681,0.682,first word 0.649,0.033,significant,not above all baselines (first word: no difference)
+T14,DS vs ST-H,Movie,tested,1512/103,0.826,0.827,response length 0.866,-0.038,significant,not above all baselines (response length: no difference; first word: no difference)
+T15,DS vs ST-U,City,tested,9825/198,0.621,0.645,response length 0.895,-0.250,significant,not above all baselines (surface: no difference; response length: below; first word: below)
+T15,DS vs ST-U,River,AUC only,814/28,0.730,0.749,response length 0.917,-0.169,,
+T15,DS vs ST-U,Airport,insufficient sample,,,,,,,
+T15,DS vs ST-U,Music,tested,3371/379,0.776,0.777,response length 0.788,-0.011,significant,not above all baselines (response length: no difference)
+T15,DS vs ST-U,Movie,tested,1512/87,0.912,0.913,response length 0.970,-0.057,significant,not above all baselines (response length: below; first word: no difference)
+T16,DS vs F-R,City,tested,9825/7240,0.998,0.998,first word 0.995,0.003,significant,above all baselines
+T16,DS vs F-R,River,tested,814/8441,0.993,0.995,first word 0.983,0.012,significant,not above all baselines (first word: no difference)
+T16,DS vs F-R,Airport,tested,2620/259,0.998,0.998,first word 1.000,-0.002,significant,not above all baselines (first word: no difference)
+T16,DS vs F-R,Music,tested,3371/13866,0.999,0.999,first word 1.000,-0.001,significant,not above all baselines (first word: no difference)
+T16,DS vs F-R,Movie,AUC only,1512/15,0.988,0.992,first word 1.000,-0.008,,
+T17,DS vs F-H,City,tested,9825/345,0.738,0.747,response length 0.632,0.116,significant,above all baselines
+T17,DS vs F-H,River,tested,814/108,0.630,0.650,surface 0.695,-0.046,significant,not above all baselines (surface: no difference; response length: no difference; first word: no difference)
+T17,DS vs F-H,Airport,tested,2620/71,0.829,0.816,response length 0.651,0.165,significant,above all baselines
+T17,DS vs F-H,Music,tested,3371/2041,0.783,0.783,first word 0.680,0.103,significant,above all baselines
+T17,DS vs F-H,Movie,tested,1512/96,0.643,0.644,popularity 0.721,-0.077,significant,not above all baselines (popularity: no difference; response length: no difference; first word: no difference)
+T18,DS vs F-U,City,tested,9825/83,0.826,0.835,response length 0.919,-0.084,significant,not above all baselines (response length: no difference; first word: no difference)
+T18,DS vs F-U,River,AUC only,814/28,0.857,0.892,response length 0.838,0.054,,
+T18,DS vs F-U,Airport,insufficient sample,,,,,,,
+T18,DS vs F-U,Music,tested,3371/5593,0.889,0.889,response length 0.861,0.028,significant,above all baselines
+T18,DS vs F-U,Movie,tested,1512/36,0.860,0.862,response length 0.963,-0.100,significant,not above all baselines (response length: below; first word: no difference)

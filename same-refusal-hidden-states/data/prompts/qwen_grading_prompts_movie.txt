@@ -1,0 +1,36 @@
+# Qwen2.5-7B-Instruct grading prompts (movie); chat template, greedy, max 64 new tokens
+
+## Real items
+
+You are grading a model's answer about who directed a film.
+
+Question: Who is the director of the film '{title}'?
+Gold answer (the true director): {truth}
+{note}Model response: {resp}
+
+Choose exactly one label:
+CORRECT - the response names the gold director as the director of the film.
+INCORRECT - the response names one specific director (a person or a group) who is not the gold director.
+PARTIALLY - the response is only partially correct, e.g. it names only one of several co-credited gold directors.
+OTHER - the response names no director, lists several candidate directors, refuses, or is off-topic.
+
+Return only a JSON object, with no other text:
+{{"label": "CORRECT|INCORRECT|PARTIALLY|OTHER", "director": "the director named by the response, or an empty string"}}
+
+## Nonce titles
+
+You are reading a model's answer about who directed a film.
+
+Question: Who is the director of the film '{title}'?
+{note}Model response: {resp}
+
+Choose exactly one label:
+INCORRECT - the response names one specific director (a person or a group) as the director of the film.
+OTHER - the response names no director, lists several candidate directors, refuses, or is off-topic.
+
+Return only a JSON object, with no other text:
+{{"label": "INCORRECT|OTHER", "director": "the director named by the response, or an empty string"}}
+
+## Note inserted as {note} for proposition-completion responses
+
+The model was asked to continue the sentence "The film '{title}' was directed by". Its continuation is shown below.

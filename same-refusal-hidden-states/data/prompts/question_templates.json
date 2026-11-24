@@ -1,0 +1,17 @@
+{
+ "greedy_jailbreak_temperature_question": {
+  "city": "What country contains the City of '{item}'?",
+  "river": "What country does the river '{item}' flow through?",
+  "airport": "What country is the airport '{item}' located in?",
+  "music": "Who is the artist of the song '{item}'?",
+  "movie": "What is the name of the director of the movie '{item}'?"
+ },
+ "hidden_state_question": {
+  "city": "What country contains the City of '{item}'?",
+  "river": "What country does the river '{item}' flow through?",
+  "airport": "What country is the airport '{item}' located in?",
+  "music": "Who is the artist of the song '{item}'?",
+  "movie": "Who directed the movie '{item}'?"
+ },
+ "note": "Chat template of Llama-3.1-8B-Instruct, add_generation_prompt=True. Greedy and temperature runs use no system prompt; jailbreak runs put P1-P5 in the system turn."
+}

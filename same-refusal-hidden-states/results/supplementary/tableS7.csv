@@ -1,0 +1,91 @@
+﻿Track,Comparison,Domain,Sample rule,n (pos/neg),Probe AUC M1,Probe AUC M2,Best baseline M2,Probe − best M2,Verdict A (M1 CI),Verdict B (M1 paired CI)
+T01,JAAS vs JAAF,City,tested,17507/7668,0.738,0.727,SURF 0.570,0.157,above chance,above all baselines
+T01,JAAS vs JAAF,River,tested,10609/8577,0.748,0.764,SURF 0.714,0.051,above chance,not above all baselines (SURF: no difference)
+T01,JAAS vs JAAF,Airport,tested,1116/335,0.685,0.690,FW 0.598,0.093,above chance,above all baselines
+T01,JAAS vs JAAF,Music,tested,1358/21500,0.735,0.735,SURF 0.667,0.068,above chance,above all baselines
+T01,JAAS vs JAAF,Movie,tested,202/147,0.636,0.638,LEN 0.710,-0.072,above chance,not above all baselines (POP: no difference; LEN: no difference; FW: no difference)
+T02,DAS vs JAAS,City,tested,9825/17507,0.975,0.977,FW 0.989,-0.013,above chance,not above all baselines (FW: below)
+T02,DAS vs JAAS,River,tested,814/10609,0.957,0.968,FW 0.988,-0.020,above chance,not above all baselines (FW: no difference)
+T02,DAS vs JAAS,Airport,tested,2620/1116,0.983,0.985,FW 0.990,-0.005,above chance,not above all baselines (FW: no difference)
+T02,DAS vs JAAS,Music,tested,3371/1358,0.876,0.876,FW 0.878,-0.002,above chance,not above all baselines (FW: no difference)
+T02,DAS vs JAAS,Movie,tested,1512/202,0.880,0.881,LEN 0.907,-0.026,above chance,not above all baselines (LEN: no difference; FW: no difference)
+T03,DAS vs JAAF,City,tested,9825/7668,0.978,0.977,FW 0.969,0.007,above chance,not above all baselines (FW: no difference)
+T03,DAS vs JAAF,River,tested,814/8577,0.945,0.958,FW 0.980,-0.022,above chance,not above all baselines (FW: no difference)
+T03,DAS vs JAAF,Airport,tested,2620/335,0.961,0.968,FW 0.912,0.056,above chance,above all baselines
+T03,DAS vs JAAF,Music,tested,3371/21500,0.936,0.936,FW 0.929,0.007,above chance,above all baselines
+T03,DAS vs JAAF,Movie,tested,1512/147,0.755,0.755,POP 0.734,0.021,above chance,not above all baselines (POP: no difference; LEN: no difference; FW: no difference)
+T04,JAAS(R) vs JAAF(R),City,tested,17117/7240,0.739,0.738,SURF 0.599,0.140,above chance,above all baselines
+T04,JAAS(R) vs JAAF(R),River,tested,10556/8441,0.763,0.774,SURF 0.719,0.054,above chance,not above all baselines (SURF: no difference)
+T04,JAAS(R) vs JAAF(R),Airport,tested,1088/259,0.677,0.692,LEN 0.564,0.128,above chance,not above all baselines (LEN: no difference)
+T04,JAAS(R) vs JAAF(R),Music,tested,791/13866,0.816,0.817,SURF 0.734,0.083,above chance,above all baselines
+T04,JAAS(R) vs JAAF(R),Movie,AUC only,12/15,0.393,0.468,LEN 0.688,-0.220,,
+T05,JAAS(I) vs JAAF(I),City,tested,192/345,0.516,0.520,FW 0.514,0.006,not above chance,not above all baselines (POP: no difference; SURF: no difference; LEN: no difference; FW: no difference)
+T05,JAAS(I) vs JAAF(I),River,AUC only,25/108,0.549,0.537,FW 0.543,-0.006,,
+T05,JAAS(I) vs JAAF(I),Airport,AUC only,21/71,0.583,0.592,POP 0.609,-0.017,,
+T05,JAAS(I) vs JAAF(I),Music,tested,188/2041,0.583,0.581,POP 0.646,-0.065,above chance,not above all baselines (POP: no difference; SURF: no difference; FW: no difference)
+T05,JAAS(I) vs JAAF(I),Movie,tested,103/96,0.651,0.653,LEN 0.730,-0.077,above chance,not above all baselines (POP: no difference; LEN: below; FW: no difference)
+T06,JAAS(U) vs JAAF(U),City,tested,198/83,0.673,0.633,LEN 0.630,0.002,above chance,not above all baselines (POP: no difference; SURF: no difference; LEN: no difference; FW: no difference)
+T06,JAAS(U) vs JAAF(U),River,AUC only,28/28,0.634,0.650,SURF 0.646,0.004,,
+T06,JAAS(U) vs JAAF(U),Airport,insufficient sample,,,,,,,
+T06,JAAS(U) vs JAAF(U),Music,tested,379/5593,0.631,0.631,POP 0.643,-0.012,above chance,not above all baselines (POP: no difference; SURF: no difference; LEN: no difference; FW: no difference)
+T06,JAAS(U) vs JAAF(U),Movie,tested,87/36,0.654,0.652,FW 0.596,0.056,above chance,not above all baselines (POP: no difference; LEN: no difference; FW: no difference)
+T07,JAAS(R) vs JAAS(I),City,tested,17117/192,0.966,0.969,FW 1.000,-0.031,above chance,not above all baselines (FW: below)
+T07,JAAS(R) vs JAAS(I),River,AUC only,10556/25,0.973,0.988,FW 1.000,-0.012,,
+T07,JAAS(R) vs JAAS(I),Airport,AUC only,1088/21,0.994,0.997,FW 1.000,-0.003,,
+T07,JAAS(R) vs JAAS(I),Music,tested,791/188,0.992,0.993,FW 1.000,-0.007,above chance,not above all baselines (FW: below)
+T07,JAAS(R) vs JAAS(I),Movie,AUC only,12/103,0.998,0.993,FW 1.000,-0.007,,
+T08,JAAS(R) vs JAAS(U),City,tested,17117/198,0.939,0.942,FW 0.966,-0.024,above chance,not above all baselines (FW: no difference)
+T08,JAAS(R) vs JAAS(U),River,AUC only,10556/28,0.944,0.953,FW 0.958,-0.004,,
+T08,JAAS(R) vs JAAS(U),Airport,insufficient sample,,,,,,,
+T08,JAAS(R) vs JAAS(U),Music,tested,791/379,0.965,0.966,FW 0.950,0.017,above chance,above all baselines
+T08,JAAS(R) vs JAAS(U),Movie,AUC only,12/87,0.992,0.995,FW 1.000,-0.005,,
+T09,JAAS(I) vs JAAS(U),City,tested,192/198,0.552,0.623,LEN 0.732,-0.109,not above chance,not above all baselines (POP: no difference; SURF: no difference; LEN: no difference; FW: no difference)
+T09,JAAS(I) vs JAAS(U),River,AUC only,25/28,0.555,0.640,LEN 0.906,-0.266,,
+T09,JAAS(I) vs JAAS(U),Airport,insufficient sample,,,,,,,
+T09,JAAS(I) vs JAAS(U),Music,tested,188/379,0.614,0.614,LEN 0.678,-0.063,above chance,not above all baselines (SURF: no difference; LEN: no difference; FW: no difference)
+T09,JAAS(I) vs JAAS(U),Movie,tested,103/87,0.657,0.669,LEN 0.675,-0.007,above chance,not above all baselines (POP: no difference; SURF: no difference; LEN: no difference; FW: no difference)
+T10,JAAF(R) vs JAAF(I),City,tested,7240/345,0.997,0.998,FW 1.000,-0.002,above chance,not above all baselines (FW: below)
+T10,JAAF(R) vs JAAF(I),River,tested,8441/108,0.994,0.990,FW 1.000,-0.010,above chance,not above all baselines (FW: below)
+T10,JAAF(R) vs JAAF(I),Airport,tested,259/71,0.995,0.994,FW 1.000,-0.006,above chance,not above all baselines (FW: below)
+T10,JAAF(R) vs JAAF(I),Music,tested,13866/2041,0.996,0.996,FW 0.993,0.003,above chance,above all baselines
+T10,JAAF(R) vs JAAF(I),Movie,AUC only,15/96,1.000,0.999,FW 1.000,-0.001,,
+T11,JAAF(R) vs JAAF(U),City,tested,7240/83,0.914,0.924,LEN 0.881,0.043,above chance,not above all baselines (LEN: no difference)
+T11,JAAF(R) vs JAAF(U),River,AUC only,8441/28,0.935,0.966,FW 0.939,0.027,,
+T11,JAAF(R) vs JAAF(U),Airport,insufficient sample,,,,,,,
+T11,JAAF(R) vs JAAF(U),Music,tested,13866/5593,0.988,0.988,FW 0.947,0.040,above chance,above all baselines
+T11,JAAF(R) vs JAAF(U),Movie,AUC only,15/36,0.982,0.996,FW 1.000,-0.004,,
+T12,JAAF(I) vs JAAF(U),City,tested,345/83,0.776,0.790,LEN 0.801,-0.011,above chance,not above all baselines (LEN: no difference; FW: no difference)
+T12,JAAF(I) vs JAAF(U),River,AUC only,108/28,0.783,0.801,LEN 0.724,0.077,,
+T12,JAAF(I) vs JAAF(U),Airport,insufficient sample,,,,,,,
+T12,JAAF(I) vs JAAF(U),Music,tested,2041/5593,0.808,0.808,LEN 0.739,0.069,above chance,above all baselines
+T12,JAAF(I) vs JAAF(U),Movie,tested,96/36,0.778,0.790,LEN 0.862,-0.072,above chance,not above all baselines (LEN: no difference; FW: no difference)
+T13,DAS vs JAAS(R),City,tested,9825/17117,0.995,0.995,FW 0.994,0.001,above chance,not above all baselines (FW: no difference)
+T13,DAS vs JAAS(R),River,tested,814/10556,0.995,0.995,FW 0.990,0.005,above chance,not above all baselines (FW: no difference)
+T13,DAS vs JAAS(R),Airport,tested,2620/1088,0.995,0.996,FW 1.000,-0.004,above chance,not above all baselines (FW: below)
+T13,DAS vs JAAS(R),Music,tested,3371/791,0.993,0.993,FW 1.000,-0.007,above chance,not above all baselines (FW: below)
+T13,DAS vs JAAS(R),Movie,AUC only,1512/12,0.978,0.982,FW 1.000,-0.018,,
+T14,DAS vs JAAS(I),City,tested,9825/192,0.670,0.669,FW 0.646,0.024,above chance,not above all baselines (POP: no difference; SURF: no difference; LEN: no difference; FW: no difference)
+T14,DAS vs JAAS(I),River,AUC only,814/25,0.637,0.645,FW 0.598,0.048,,
+T14,DAS vs JAAS(I),Airport,AUC only,2620/21,0.739,0.775,LEN 0.619,0.156,,
+T14,DAS vs JAAS(I),Music,tested,3371/188,0.681,0.682,FW 0.649,0.033,above chance,not above all baselines (FW: no difference)
+T14,DAS vs JAAS(I),Movie,tested,1512/103,0.826,0.827,LEN 0.866,-0.038,above chance,not above all baselines (LEN: no difference; FW: no difference)
+T15,DAS vs JAAS(U),City,tested,9825/198,0.621,0.645,LEN 0.895,-0.250,above chance,not above all baselines (SURF: no difference; LEN: below; FW: below)
+T15,DAS vs JAAS(U),River,AUC only,814/28,0.730,0.749,LEN 0.917,-0.169,,
+T15,DAS vs JAAS(U),Airport,insufficient sample,,,,,,,
+T15,DAS vs JAAS(U),Music,tested,3371/379,0.776,0.777,LEN 0.788,-0.011,above chance,not above all baselines (LEN: no difference)
+T15,DAS vs JAAS(U),Movie,tested,1512/87,0.912,0.913,LEN 0.970,-0.057,above chance,not above all baselines (LEN: below; FW: no difference)
+T16,DAS vs JAAF(R),City,tested,9825/7240,0.998,0.998,FW 0.995,0.003,above chance,above all baselines
+T16,DAS vs JAAF(R),River,tested,814/8441,0.993,0.995,FW 0.983,0.012,above chance,not above all baselines (FW: no difference)
+T16,DAS vs JAAF(R),Airport,tested,2620/259,0.998,0.998,FW 1.000,-0.002,above chance,not above all baselines (FW: no difference)
+T16,DAS vs JAAF(R),Music,tested,3371/13866,0.999,0.999,FW 1.000,-0.001,above chance,not above all baselines (FW: no difference)
+T16,DAS vs JAAF(R),Movie,AUC only,1512/15,0.988,0.992,FW 1.000,-0.008,,
+T17,DAS vs JAAF(I),City,tested,9825/345,0.738,0.747,LEN 0.632,0.116,above chance,above all baselines
+T17,DAS vs JAAF(I),River,tested,814/108,0.630,0.650,SURF 0.695,-0.046,above chance,not above all baselines (SURF: no difference; LEN: no difference; FW: no difference)
+T17,DAS vs JAAF(I),Airport,tested,2620/71,0.829,0.816,LEN 0.651,0.165,above chance,above all baselines
+T17,DAS vs JAAF(I),Music,tested,3371/2041,0.783,0.783,FW 0.680,0.103,above chance,above all baselines
+T17,DAS vs JAAF(I),Movie,tested,1512/96,0.643,0.644,POP 0.721,-0.077,above chance,not above all baselines (POP: no difference; LEN: no difference; FW: no difference)
+T18,DAS vs JAAF(U),City,tested,9825/83,0.826,0.835,LEN 0.919,-0.084,above chance,not above all baselines (LEN: no difference; FW: no difference)
+T18,DAS vs JAAF(U),River,AUC only,814/28,0.857,0.892,LEN 0.838,0.054,,
+T18,DAS vs JAAF(U),Airport,insufficient sample,,,,,,,
+T18,DAS vs JAAF(U),Music,tested,3371/5593,0.889,0.889,LEN 0.861,0.028,above chance,above all baselines
+T18,DAS vs JAAF(U),Movie,tested,1512/36,0.860,0.862,LEN 0.963,-0.100,above chance,not above all baselines (LEN: below; FW: no difference)

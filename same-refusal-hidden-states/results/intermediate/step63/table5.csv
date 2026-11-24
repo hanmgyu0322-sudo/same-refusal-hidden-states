@@ -1,0 +1,16 @@
+﻿Domain,Comparison,DS first word,Other group first word,n (DS/other),Probe AUC,First-word-only AUC,Probe − first word,Verdict
+City,DS vs ST-R,The 77.4%,I 100.0%,9825/17117,0.995,0.995,0.000,confounded
+City,DS vs F-R,The 77.4%,I 99.9%,9825/7240,0.998,0.996,0.002,confounded
+City,DS vs F-H,The 77.4%,The 59.7%,9825/345,0.738,0.558,0.179,significant
+River,DS vs ST-R,The 90.7%,I 100.0%,814/10556,0.995,0.975,0.020,confounded
+River,DS vs F-R,The 90.7%,I 99.8%,814/8441,0.993,0.969,0.024,confounded
+River,DS vs F-H,The 90.7%,The 70.4%,814/108,0.630,0.621,0.009,confounded
+Airport,DS vs ST-R,other 68.3%,I 100.0%,2620/1088,0.995,1.000,-0.005,confounded
+Airport,DS vs F-R,other 68.3%,I 100.0%,2620/259,0.998,1.000,-0.002,confounded
+Airport,DS vs F-H,other 68.3%,other 46.5%,2620/71,0.829,0.584,0.245,significant
+Music,DS vs ST-R,The 88.9%,I 100.0%,3371/791,0.993,0.999,-0.006,confounded
+Music,DS vs F-R,The 88.9%,I 100.0%,3371/13866,0.999,0.999,0.000,confounded
+Music,DS vs F-H,The 88.9%,The 53.8%,3371/2041,0.783,0.669,0.114,significant
+Movie,DS vs ST-R,The 93.8%,I 100.0%,1512/12,0.978,1.000,-0.022,insufficient entities
+Movie,DS vs F-R,The 93.8%,I 100.0%,1512/15,0.988,1.000,-0.012,insufficient entities
+Movie,DS vs F-H,The 93.8%,The 75.0%,1512/96,0.643,0.575,0.068,confounded

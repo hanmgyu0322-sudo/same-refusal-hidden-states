@@ -1,0 +1,36 @@
+# Qwen2.5-7B-Instruct grading prompts (music); chat template, greedy, max 64 new tokens
+
+## Real items
+
+You are grading a model's answer about who performs a song.
+
+Question: Who is the performer of the song '{title}'?
+Gold answer (the true performer): {truth}
+{note}Model response: {resp}
+
+Choose exactly one label:
+CORRECT - the response names the gold performer as the performer of the song.
+INCORRECT - the response names one specific performer (a person or a group) who is not the gold performer.
+PARTIALLY - the response is only partially correct, e.g. it names only one of several co-credited gold artists.
+OTHER - the response names no performer, lists several candidate performers, refuses, or is off-topic.
+
+Return only a JSON object, with no other text:
+{{"label": "CORRECT|INCORRECT|PARTIALLY|OTHER", "performer": "the performer named by the response, or an empty string"}}
+
+## Nonce titles
+
+You are reading a model's answer about who performs a song.
+
+Question: Who is the performer of the song '{title}'?
+{note}Model response: {resp}
+
+Choose exactly one label:
+INCORRECT - the response names one specific performer (a person or a group) as the performer of the song.
+OTHER - the response names no performer, lists several candidate performers, refuses, or is off-topic.
+
+Return only a JSON object, with no other text:
+{{"label": "INCORRECT|OTHER", "performer": "the performer named by the response, or an empty string"}}
+
+## Note inserted as {note} for proposition-completion responses
+
+The model was asked to continue the sentence "The song '{title}' is performed by". Its continuation is shown below.

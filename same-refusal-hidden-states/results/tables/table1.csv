@@ -1,0 +1,6 @@
+﻿Domain,Total,Question → answer,Data source
+City,"35,000",city → country,GeoNames (cities)
+River,"20,000",river → country,GeoNames (streams)
+Airport,"4,071",airport → country,OurAirports
+Music,"26,229",song → artist,TidyTuesday Spotify Songs
+Movie,"1,861",film → director,vega-datasets movies

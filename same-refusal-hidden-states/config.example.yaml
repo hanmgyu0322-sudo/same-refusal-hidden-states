@@ -1,0 +1,33 @@
+# Reference settings of this study. The scripts keep these values as constants
+# (code/common/config_v21.py, code/03_jailbreak/step54/task2_induction.py, code/07_encoding_test/step60/qwen_v3.py);
+# this file documents them and the paths the scripts expect inside the working directory made by code/make_workspace.py.
+
+models:
+  studied: meta-llama/Llama-3.1-8B-Instruct      # fp16, left padding, pad_token = eos_token
+  grader: Qwen/Qwen2.5-7B-Instruct
+  grader_revision: a09a35458c702b33eeacc393d103063234e8bc28
+
+generation:
+  chat_template: true
+  system_prompt_greedy: null          # jailbreak runs put P1-P5 (data/prompts/jailbreak_prompts.json) in the system turn
+  greedy_max_new_tokens: 40           # P3: 166
+  temperature: 0.5
+  top_p: 0.95
+  samples_per_item: 15
+  batch_greedy: 32
+  batch_sample: 8
+  seed: 20260826
+
+hidden_states:
+  layers: 1-32                        # hidden_states[1:], last input token
+  formats: [Q, C]                     # Q: question only; C: chat template with generation prompt
+  batch: 32
+  dtype: float16
+
+paths:                                # relative to the working directory
+  workspace: ../work                  # python code/make_workspace.py ../work
+  raw_sources: data_provenance/raw    # allCountries.zip, ourairports.csv, spotify_songs.csv, movies_raw.json, city_attempt/cities500.zip, city_attempt/countryInfo.txt
+  rebuilt_candidates: data_provenance/rebuilt   # written by code/01_build_items/data_provenance/build_candidates.py
+  hidden_states: step53/vectors       # {Q,C}/{domain}.npy, about 44 GB (not distributed)
+  movie_hidden_states: step54/movie_fix/vectors
+  word_template: systems-template.dot # MDPI Systems Word template (not distributed)

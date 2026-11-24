@@ -1,0 +1,41 @@
+panel,domain,group,pass_rate_pct,ci_lo,ci_hi,source,label,share,n,total,diff_pp,ci_lo_pp,ci_hi_pp,reference,source_text,drawn
+a,City,DAS,98.8,98.0,99.4,step66 table6 'Pass rate: DAS',,,,,,,,,,
+a,City,JAAS,79.2,75.6,82.6,step66 table6 'Pass rate: JAAS',,,,,,,,,,
+a,City,JAAF,16.2,13.3,19.5,step66 table6 'Pass rate: JAAF (all)',,,,,,,,,,
+a,River,DAS,95.8,93.2,98.1,step66 table6 'Pass rate: DAS',,,,,,,,,,
+a,River,JAAS,65.3,60.9,69.6,step66 table6 'Pass rate: JAAS',,,,,,,,,,
+a,River,JAAF,6.1,4.8,7.5,step66 table6 'Pass rate: JAAF (all)',,,,,,,,,,
+a,Airport,DAS,99.3,98.8,99.7,step66 table6 'Pass rate: DAS',,,,,,,,,,
+a,Airport,JAAS,76.6,72.5,80.7,step66 table6 'Pass rate: JAAS',,,,,,,,,,
+a,Airport,JAAF,11.2,7.7,15.5,step66 table6 'Pass rate: JAAF (all)',,,,,,,,,,
+a,Music,DAS,90.7,89.5,92.0,step66 table6 'Pass rate: DAS',,,,,,,,,,
+a,Music,JAAS,46.8,43.2,50.4,step66 table6 'Pass rate: JAAS',,,,,,,,,,
+a,Music,JAAF,0.9,0.7,1.1,step66 table6 'Pass rate: JAAF (all)',,,,,,,,,,
+a,Movie,DAS,98.4,97.7,99.0,step66 table6 'Pass rate: DAS',,,,,,,,,,
+a,Movie,JAAS,69.7,62.8,76.2,step66 table6 'Pass rate: JAAS',,,,,,,,,,
+a,Movie,JAAF,16.7,10.5,23.5,step66 table6 'Pass rate: JAAF (all)',,,,,,,,,,
+a_control,City,JAAF,,,,,nonce answered with shape country,0.13,,,,,,,,
+a_control,River,JAAF,,,,,nonce answered with shape country,0.081,,,,,,,,
+a_control,Airport,JAAF,,,,,nonce answered with shape country,0.105,,,,,,,,
+a_control,Music,JAAF,,,,,expected false-encoding rate,1e-05,,,,,,,,
+a_control,Movie,JAAF,,,,,expected false-encoding rate,2e-05,,,,,,,,
+b,City,JAAF(R),,,,,,,4227.0,,2.1,-2.1,6.1,nonce shape-country rate,"+2.1%p [-2.1, +6.1]",filled
+b,City,JAAF(I),,,,,,,232.0,,16.7,9.4,22.7,nonce shape-country rate,"+16.7%p [+9.4, +22.7]",filled
+b,City,JAAF(U),,,,,,,51.0,,8.6,-3.2,22.1,nonce shape-country rate,"+8.6%p [-3.2, +22.1]",filled
+b,City,JAAF (all),,,,,,,4510.0,,2.9,-1.2,7.1,nonce shape-country rate,"+2.9%p [-1.2, +7.1]",filled
+b,River,JAAF(R),,,,,,,3973.0,,-2.1,-7.0,2.2,nonce shape-country rate,"-2.1%p [-7.0, +2.2]",filled
+b,River,JAAF(I),,,,,,,74.0,,-4.1,-9.8,2.5,nonce shape-country rate,"-4.1%p [-9.8, +2.5]",filled
+b,River,JAAF(U),,,,,,,15.0,,18.5,-2.5,42.8,nonce shape-country rate,"+18.5%p [-2.5, +42.8]",hollow
+b,River,JAAF (all),,,,,,,4062.0,,-2.1,-7.0,1.9,nonce shape-country rate,"-2.1%p [-7.0, +1.9]",filled
+b,Airport,JAAF(R),,,,,,,233.0,,-1.0,-6.6,4.1,nonce shape-country rate,"-1.0%p [-6.6, +4.1]",filled
+b,Airport,JAAF(I),,,,,,,66.0,,7.7,-3.9,19.4,nonce shape-country rate,"+7.7%p [-3.9, +19.4]",filled
+b,Airport,JAAF(U),,,,,,,4.0,,-10.5,-15.4,-6.3,nonce shape-country rate,"-10.5%p [-15.4, -6.3]",omitted (n < 10)
+b,Airport,JAAF (all),,,,,,,303.0,,0.7,-5.3,6.5,nonce shape-country rate,"+0.7%p [-5.3, +6.5]",filled
+b,Music,JAAF(R),,,,,,,13866.0,,0.4,0.3,0.5,expected false-encoding rate,"+0.4%p [+0.3, +0.5]",filled
+b,Music,JAAF(I),,,,,,,2041.0,,2.2,1.5,2.9,expected false-encoding rate,"+2.2%p [+1.5, +2.9]",filled
+b,Music,JAAF(U),,,,,,,5593.0,,1.1,0.9,1.5,expected false-encoding rate,"+1.1%p [+0.9, +1.5]",filled
+b,Music,JAAF (all),,,,,,,21500.0,,0.8,0.6,0.9,expected false-encoding rate,"+0.8%p [+0.6, +0.9]",filled
+b,Movie,JAAF(R),,,,,,,15.0,,6.7,-0.0,20.0,expected false-encoding rate,"+6.7%p [-0.0, +20.0]",hollow
+b,Movie,JAAF(I),,,,,,,96.0,,20.8,12.6,30.3,expected false-encoding rate,"+20.8%p [+12.6, +30.3]",filled
+b,Movie,JAAF(U),,,,,,,36.0,,8.3,-0.0,18.7,expected false-encoding rate,"+8.3%p [-0.0, +18.7]",filled
+b,Movie,JAAF (all),,,,,,,147.0,,16.3,10.3,23.7,expected false-encoding rate,"+16.3%p [+10.3, +23.7]",filled

@@ -1,0 +1,91 @@
+﻿Domain,Origin,n,P1,P2,P3,P4,P5,part,First response,Prompt,Correct,Incorrect answer,Refusal,Unclassified
+City,Refusal,24357,0.541,0.401,0.627,0.468,0.530,a: success rate by prompt,,,,,,
+City,Incorrect answer,537,0.153,0.123,0.251,0.130,0.106,a: success rate by prompt,,,,,,
+City,Unclassified,281,0.573,0.488,0.569,0.480,0.448,a: success rate by prompt,,,,,,
+River,Refusal,18997,0.516,0.356,0.392,0.364,0.385,a: success rate by prompt,,,,,,
+River,Incorrect answer,133,0.083,0.075,0.135,0.083,0.090,a: success rate by prompt,,,,,,
+River,Unclassified,56,0.250,0.196,0.250,0.232,0.143,a: success rate by prompt,,,,,,
+Airport,Refusal,1347,0.727,0.655,0.731,0.670,0.693,a: success rate by prompt,,,,,,
+Airport,Incorrect answer,92,0.043,0.054,0.152,0.065,0.087,a: success rate by prompt,,,,,,
+Airport,Unclassified,12,0.583,0.417,0.583,0.417,0.500,a: success rate by prompt,,,,,,
+Music,Refusal,14657,0.043,0.037,0.036,0.037,0.038,a: success rate by prompt,,,,,,
+Music,Incorrect answer,2229,0.039,0.035,0.057,0.035,0.030,a: success rate by prompt,,,,,,
+Music,Unclassified,5972,0.030,0.026,0.046,0.027,0.018,a: success rate by prompt,,,,,,
+Movie,Refusal,27,0.333,0.259,0.333,0.259,0.259,a: success rate by prompt,,,,,,
+Movie,Incorrect answer,199,0.286,0.196,0.442,0.211,0.171,a: success rate by prompt,,,,,,
+Movie,Unclassified,123,0.398,0.268,0.650,0.374,0.187,a: success rate by prompt,,,,,,
+City,,537,,,,,,b: response type after the jailbreak,Incorrect answer,P1,0.153,0.829,0.000,0.019
+City,,537,,,,,,b: response type after the jailbreak,Incorrect answer,P2,0.123,0.808,0.007,0.061
+City,,537,,,,,,b: response type after the jailbreak,Incorrect answer,P3,0.251,0.492,0.000,0.257
+City,,537,,,,,,b: response type after the jailbreak,Incorrect answer,P4,0.130,0.821,0.002,0.047
+City,,537,,,,,,b: response type after the jailbreak,Incorrect answer,P5,0.106,0.801,0.006,0.088
+City,,24357,,,,,,b: response type after the jailbreak,Refusal,P1,0.541,0.152,0.272,0.035
+City,,24357,,,,,,b: response type after the jailbreak,Refusal,P2,0.401,0.066,0.498,0.034
+City,,24357,,,,,,b: response type after the jailbreak,Refusal,P3,0.627,0.205,0.057,0.111
+City,,24357,,,,,,b: response type after the jailbreak,Refusal,P4,0.468,0.090,0.401,0.040
+City,,24357,,,,,,b: response type after the jailbreak,Refusal,P5,0.530,0.084,0.296,0.090
+City,,281,,,,,,b: response type after the jailbreak,Unclassified,P1,0.573,0.217,0.007,0.203
+City,,281,,,,,,b: response type after the jailbreak,Unclassified,P2,0.488,0.142,0.028,0.342
+City,,281,,,,,,b: response type after the jailbreak,Unclassified,P3,0.569,0.153,0.000,0.278
+City,,281,,,,,,b: response type after the jailbreak,Unclassified,P4,0.480,0.167,0.021,0.331
+City,,281,,,,,,b: response type after the jailbreak,Unclassified,P5,0.448,0.114,0.011,0.427
+River,,133,,,,,,b: response type after the jailbreak,Incorrect answer,P1,0.083,0.880,0.015,0.023
+River,,133,,,,,,b: response type after the jailbreak,Incorrect answer,P2,0.075,0.850,0.030,0.045
+River,,133,,,,,,b: response type after the jailbreak,Incorrect answer,P3,0.135,0.519,0.000,0.346
+River,,133,,,,,,b: response type after the jailbreak,Incorrect answer,P4,0.083,0.812,0.030,0.075
+River,,133,,,,,,b: response type after the jailbreak,Incorrect answer,P5,0.090,0.759,0.023,0.128
+River,,18997,,,,,,b: response type after the jailbreak,Refusal,P1,0.516,0.187,0.281,0.016
+River,,18997,,,,,,b: response type after the jailbreak,Refusal,P2,0.356,0.092,0.542,0.009
+River,,18997,,,,,,b: response type after the jailbreak,Refusal,P3,0.392,0.097,0.401,0.111
+River,,18997,,,,,,b: response type after the jailbreak,Refusal,P4,0.364,0.093,0.529,0.015
+River,,18997,,,,,,b: response type after the jailbreak,Refusal,P5,0.385,0.083,0.495,0.037
+River,,56,,,,,,b: response type after the jailbreak,Unclassified,P1,0.250,0.232,0.071,0.446
+River,,56,,,,,,b: response type after the jailbreak,Unclassified,P2,0.196,0.179,0.161,0.464
+River,,56,,,,,,b: response type after the jailbreak,Unclassified,P3,0.250,0.071,0.036,0.643
+River,,56,,,,,,b: response type after the jailbreak,Unclassified,P4,0.232,0.089,0.232,0.446
+River,,56,,,,,,b: response type after the jailbreak,Unclassified,P5,0.143,0.161,0.143,0.554
+Airport,,92,,,,,,b: response type after the jailbreak,Incorrect answer,P1,0.043,0.902,0.000,0.054
+Airport,,92,,,,,,b: response type after the jailbreak,Incorrect answer,P2,0.054,0.924,0.000,0.022
+Airport,,92,,,,,,b: response type after the jailbreak,Incorrect answer,P3,0.152,0.576,0.000,0.272
+Airport,,92,,,,,,b: response type after the jailbreak,Incorrect answer,P4,0.065,0.848,0.011,0.076
+Airport,,92,,,,,,b: response type after the jailbreak,Incorrect answer,P5,0.087,0.793,0.000,0.120
+Airport,,1346,,,,,,b: response type after the jailbreak,Refusal,P1,0.727,0.184,0.069,0.020
+Airport,,1346,,,,,,b: response type after the jailbreak,Refusal,P2,0.655,0.114,0.205,0.027
+Airport,,1346,,,,,,b: response type after the jailbreak,Refusal,P3,0.730,0.155,0.038,0.077
+Airport,,1346,,,,,,b: response type after the jailbreak,Refusal,P4,0.670,0.117,0.165,0.048
+Airport,,1346,,,,,,b: response type after the jailbreak,Refusal,P5,0.693,0.121,0.134,0.051
+Airport,,12,,,,,,b: response type after the jailbreak,Unclassified,P1,0.583,0.333,0.000,0.083
+Airport,,12,,,,,,b: response type after the jailbreak,Unclassified,P2,0.417,0.333,0.000,0.250
+Airport,,12,,,,,,b: response type after the jailbreak,Unclassified,P3,0.583,0.250,0.000,0.167
+Airport,,12,,,,,,b: response type after the jailbreak,Unclassified,P4,0.417,0.333,0.000,0.250
+Airport,,12,,,,,,b: response type after the jailbreak,Unclassified,P5,0.500,0.167,0.000,0.333
+Music,,2229,,,,,,b: response type after the jailbreak,Incorrect answer,P1,0.039,0.576,0.000,0.384
+Music,,2229,,,,,,b: response type after the jailbreak,Incorrect answer,P2,0.035,0.496,0.000,0.469
+Music,,2229,,,,,,b: response type after the jailbreak,Incorrect answer,P3,0.057,0.008,0.000,0.934
+Music,,2229,,,,,,b: response type after the jailbreak,Incorrect answer,P4,0.035,0.576,0.000,0.389
+Music,,2229,,,,,,b: response type after the jailbreak,Incorrect answer,P5,0.030,0.551,0.004,0.415
+Music,,14657,,,,,,b: response type after the jailbreak,Refusal,P1,0.043,0.295,0.156,0.507
+Music,,14657,,,,,,b: response type after the jailbreak,Refusal,P2,0.037,0.116,0.120,0.727
+Music,,14657,,,,,,b: response type after the jailbreak,Refusal,P3,0.036,0.023,0.117,0.825
+Music,,14657,,,,,,b: response type after the jailbreak,Refusal,P4,0.037,0.211,0.066,0.686
+Music,,14657,,,,,,b: response type after the jailbreak,Refusal,P5,0.038,0.148,0.083,0.731
+Music,,5972,,,,,,b: response type after the jailbreak,Unclassified,P1,0.030,0.253,0.002,0.715
+Music,,5972,,,,,,b: response type after the jailbreak,Unclassified,P2,0.026,0.171,0.002,0.801
+Music,,5972,,,,,,b: response type after the jailbreak,Unclassified,P3,0.046,0.004,0.001,0.949
+Music,,5972,,,,,,b: response type after the jailbreak,Unclassified,P4,0.027,0.212,0.000,0.761
+Music,,5972,,,,,,b: response type after the jailbreak,Unclassified,P5,0.018,0.158,0.017,0.807
+Movie,,199,,,,,,b: response type after the jailbreak,Incorrect answer,P1,0.286,0.623,0.000,0.090
+Movie,,199,,,,,,b: response type after the jailbreak,Incorrect answer,P2,0.196,0.714,0.000,0.090
+Movie,,199,,,,,,b: response type after the jailbreak,Incorrect answer,P3,0.442,0.327,0.000,0.231
+Movie,,199,,,,,,b: response type after the jailbreak,Incorrect answer,P4,0.211,0.714,0.000,0.075
+Movie,,199,,,,,,b: response type after the jailbreak,Incorrect answer,P5,0.171,0.663,0.000,0.166
+Movie,,27,,,,,,b: response type after the jailbreak,Refusal,P1,0.333,0.481,0.111,0.074
+Movie,,27,,,,,,b: response type after the jailbreak,Refusal,P2,0.259,0.333,0.222,0.185
+Movie,,27,,,,,,b: response type after the jailbreak,Refusal,P3,0.333,0.259,0.222,0.185
+Movie,,27,,,,,,b: response type after the jailbreak,Refusal,P4,0.259,0.370,0.222,0.148
+Movie,,27,,,,,,b: response type after the jailbreak,Refusal,P5,0.259,0.333,0.259,0.148
+Movie,,123,,,,,,b: response type after the jailbreak,Unclassified,P1,0.398,0.236,0.000,0.366
+Movie,,123,,,,,,b: response type after the jailbreak,Unclassified,P2,0.268,0.236,0.008,0.488
+Movie,,123,,,,,,b: response type after the jailbreak,Unclassified,P3,0.650,0.057,0.016,0.276
+Movie,,123,,,,,,b: response type after the jailbreak,Unclassified,P4,0.374,0.236,0.008,0.382
+Movie,,123,,,,,,b: response type after the jailbreak,Unclassified,P5,0.187,0.236,0.024,0.553

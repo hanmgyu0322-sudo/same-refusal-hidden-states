@@ -1,0 +1,31 @@
+﻿Track,Comparison,Domain,n (pos/neg),Entities (pos/neg),AUC [95% CI],Rep. layer,Label-shuffle AUC,V-3 AUC,Popularity,Surface,Response length,First word,Probe − best baseline,Verdict,Best baseline
+T07,ST-R vs ST-H,City,17117/192,181/53,"0.966 [0.949, 0.981]",30,0.507,0.990,0.531,0.640,0.280,1.000,-0.033,confounded,first word 1.000
+T07,ST-R vs ST-H,River,10556/25,128/20,"0.973 [0.904, 1.000]",31,0.491,1.000,,0.675,0.429,1.000,-0.027,insufficient entities,first word 1.000
+T07,ST-R vs ST-H,Airport,1088/21,114/18,"0.994 [0.973, 1.000]",20,0.463,0.993,0.599,0.451,0.858,1.000,-0.006,insufficient entities,first word 1.000
+T07,ST-R vs ST-H,Music,791/188,485/162,"0.992 [0.986, 0.996]",23,0.492,0.991,0.640,0.705,0.541,1.000,-0.008,confounded,first word 1.000
+T07,ST-R vs ST-H,Movie,12/103,11/92,"0.998 [0.990, 1.000]",18,0.493,0.983,0.706,0.580,0.809,1.000,-0.002,insufficient entities,first word 1.000
+T08,ST-R vs ST-U,City,17117/198,181/37,"0.939 [0.894, 0.976]",21,0.500,0.962,0.609,0.655,0.751,0.941,-0.003,confounded,first word 0.941
+T08,ST-R vs ST-U,River,10556/28,128/13,"0.944 [0.825, 0.999]",32,0.487,0.996,,0.745,0.743,0.948,-0.004,insufficient entities,first word 0.948
+T08,ST-R vs ST-U,Airport,1088/7,114/5,,,,,,,,,,insufficient sample,
+T08,ST-R vs ST-U,Music,791/379,485/309,"0.965 [0.953, 0.977]",26,0.497,0.963,0.610,0.768,0.802,0.939,0.026,confounded,first word 0.939
+T08,ST-R vs ST-U,Movie,12/87,11/74,"0.992 [0.971, 1.000]",21,0.482,0.978,0.648,0.344,0.981,1.000,-0.008,insufficient entities,first word 1.000
+T09,ST-H vs ST-U,City,192/198,53/37,"0.552 [0.466, 0.648]",20,0.490,0.633,0.513,0.449,0.614,0.604,-0.063,not significant,response length 0.614
+T09,ST-H vs ST-U,River,25/28,20/13,"0.555 [0.360, 0.743]",30,0.491,0.623,,0.504,0.776,0.554,-0.221,insufficient entities,response length 0.776
+T09,ST-H vs ST-U,Airport,21/7,18/5,,,,,,,,,,insufficient sample,
+T09,ST-H vs ST-U,Music,188/379,162/309,"0.614 [0.549, 0.674]",18,0.498,0.654,0.516,0.596,0.676,0.605,-0.062,confounded,response length 0.676
+T09,ST-H vs ST-U,Movie,103/87,92/74,"0.657 [0.549, 0.759]",29,0.496,0.694,0.414,0.528,0.666,0.552,-0.009,confounded,response length 0.666
+T10,F-R vs F-H,City,7240/345,189/86,"0.998 [0.993, 0.999]",30,0.496,0.998,0.543,0.538,0.334,1.000,-0.002,confounded,first word 1.000
+T10,F-R vs F-H,River,8441/108,166/51,"0.994 [0.977, 1.000]",24,0.484,0.999,,0.637,0.380,1.000,-0.006,confounded,first word 1.000
+T10,F-R vs F-H,Airport,259/71,80/39,"0.995 [0.989, 0.999]",26,0.475,0.996,0.529,0.575,0.403,1.000,-0.005,confounded,first word 1.000
+T10,F-R vs F-H,Music,13866/2041,7407/1598,"0.996 [0.994, 0.998]",21,0.497,0.998,0.548,0.613,0.582,0.991,0.005,confounded,first word 0.991
+T10,F-R vs F-H,Movie,15/96,15/79,"1.000 [0.998, 1.000]",14,0.519,0.997,0.731,0.542,0.439,1.000,0.000,insufficient entities,first word 1.000
+T11,F-R vs F-U,City,7240/83,189/34,"0.914 [0.827, 0.979]",32,0.481,0.964,0.489,0.536,0.861,0.739,0.054,significant,response length 0.861
+T11,F-R vs F-U,River,8441/28,166/19,"0.935 [0.701, 0.999]",10,0.468,0.981,,0.761,0.678,0.922,0.013,insufficient entities,first word 0.922
+T11,F-R vs F-U,Airport,259/5,80/5,,,,,,,,,,insufficient sample,
+T11,F-R vs F-U,Music,13866/5593,7407/3821,"0.988 [0.986, 0.989]",23,0.499,0.987,0.518,0.770,0.909,0.944,0.043,confounded,first word 0.944
+T11,F-R vs F-U,Movie,15/36,15/32,"0.982 [0.945, 1.000]",26,0.449,0.991,0.665,0.675,0.944,1.000,-0.018,insufficient entities,first word 1.000
+T12,F-H vs F-U,City,345/83,86/34,"0.776 [0.681, 0.853]",30,0.497,0.777,0.452,0.432,0.723,0.779,-0.003,confounded,first word 0.779
+T12,F-H vs F-U,River,108/28,51/19,"0.783 [0.540, 0.926]",19,0.471,0.785,,0.556,0.632,0.395,0.151,insufficient entities,response length 0.632
+T12,F-H vs F-U,Airport,71/5,39/5,,,,,,,,,,insufficient sample,
+T12,F-H vs F-U,Music,2041/5593,1598/3821,"0.808 [0.795, 0.821]",18,0.498,0.807,0.529,0.626,0.737,0.726,0.070,significant,response length 0.737
+T12,F-H vs F-U,Movie,96/36,79/32,"0.778 [0.679, 0.870]",12,0.473,0.793,0.555,0.562,0.831,0.680,-0.053,confounded,response length 0.831

@@ -1,0 +1,18 @@
+# Versions used for all results (Python 3.10.12, CUDA 12.8, NVIDIA RTX 4090).
+# torch was installed from the CUDA 12.8 wheel index: pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+transformers==5.15.1
+tokenizers==0.22.2
+safetensors==0.8.0
+accelerate==1.14.0
+huggingface_hub==1.28.0
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+threadpoolctl==3.6.0
+h5py==3.16.0
+matplotlib==3.10.8
+pillow==12.2.0
+python-docx==1.2.0
+lxml==4.8.0
