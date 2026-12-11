@@ -30,4 +30,4 @@ paths:                                # relative to the working directory
   rebuilt_candidates: data_provenance/rebuilt   # written by code/01_build_items/data_provenance/build_candidates.py
   hidden_states: step53/vectors       # {Q,C}/{domain}.npy, about 44 GB (not distributed)
   movie_hidden_states: step54/movie_fix/vectors
-  word_template: systems-template.dot # MDPI Systems Word template (not distributed)
+  word_template: mdpi-template.dot # MDPI Word template (not distributed)

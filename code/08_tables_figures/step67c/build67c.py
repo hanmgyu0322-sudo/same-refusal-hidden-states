@@ -1,7 +1,7 @@
 # What this script makes: final MDPI-style docx tables: tables_mdpi.docx (Tables 1-6) and supplementary_tables.docx (Tables S1-S10). Used in the paper: Tables 1-6, S1-S10.
 """step67c 표(step67b에서: 행 나눔 금지 cantSplit, 본문 표 도메인 묶음 keepNext, 보충 표는 Domain 열 대신 도메인 소제목 행, 머리글 괄호 묶음 앞 줄바꿈, 정수 천 단위 쉼표, 부록 A→보충 S).
 step67b 표(step67 build67.py에서 레이아웃만 고침: 줄간격은 템플릿 값, 쪼개지지 않는 토큰 기준 열 너비, 셀당 tcW 하나, Track 열 삭제, 음수 부호 −).
-step67 표: MDPI Systems 템플릿 스타일로 표 1~6(tables_mdpi.docx)과 부록 표 A1~A10(tables_appendix_mdpi.docx)을 만든다.
+step67 표: MDPI Word 템플릿 스타일로 표 1~6(tables_mdpi.docx)과 부록 표 A1~A10(tables_appendix_mdpi.docx)을 만든다.
 값은 원본 csv 문자열 그대로(두 줄 나누기, 천 단위 쉼표만). 도메인 세로 병합, 도메인 사이 0.5 pt 선, 열 수에 따른 너비, 넘치면 가로 구역.
 셀 ↔ 원본 대응표(manifest)를 step67/tmp/manifest.json에 남긴다(검증용). 사용: python3 step67/build67.py"""
 import os, re, json, zipfile, copy
@@ -24,7 +24,7 @@ DOMS = ["City", "River", "Airport", "Music", "Movie"]
 
 # ------------------------------------------------------------------ 템플릿
 def template(supp=False):
-    with zipfile.ZipFile("systems-template.dot") as zin, zipfile.ZipFile(TPL, "w", zipfile.ZIP_DEFLATED) as zout:
+    with zipfile.ZipFile("mdpi-template.dot") as zin, zipfile.ZipFile(TPL, "w", zipfile.ZIP_DEFLATED) as zout:
         for it in zin.infolist():
             b = zin.read(it.filename)
             if it.filename == "[Content_Types].xml": b = b.replace(b"wordprocessingml.template.main+xml", b"wordprocessingml.document.main+xml")

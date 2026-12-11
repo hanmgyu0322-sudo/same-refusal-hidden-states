@@ -1,6 +1,6 @@
 # rebuilt music/movie files and downloaded source files (not redistributed)
 data/rebuilt/
-# MDPI Systems Word template (download from the MDPI website)
+# MDPI Word template (download from the MDPI website)
 templates/
 # hidden states (about 45 GB; rebuild with code/04_hidden_states)
 step53/vectors/

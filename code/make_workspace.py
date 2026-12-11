@@ -3,12 +3,12 @@
 """The scripts keep the relative paths of the original project (for example step57/step57_labels.csv), and run with
 the working directory as the project root. This script rebuilds that layout from the repository:
 
-  python code/make_workspace.py WORKDIR [--template PATH/TO/systems-template.dot]
+  python code/make_workspace.py WORKDIR [--template PATH/TO/mdpi-template.dot]
 
 1. copies every code/<stage>/ tree into WORKDIR (merged; file paths inside each stage are the original ones)
 2. copies or un-gzips every file listed in code/workspace_layout.csv to its original path; for the five files whose music/movie
    source values were removed, it uses the complete copies written by code/01_build_items/rebuild_music_movie.py (data/rebuilt/)
-3. copies the MDPI Systems Word template from templates/systems-template.dot or --template (needed only for the .docx tables; not redistributed)
+3. copies the MDPI Word template from templates/mdpi-template.dot or --template (needed only for the .docx tables; not redistributed)
 
 Files that are not in this repository (hidden states, raw source downloads, model weights) are not created;
 the stages that need them document how to make them (see README.md)."""
@@ -47,7 +47,7 @@ for src, dsts in RAWMAP:
     if os.path.exists(os.path.join(REPO, src)):
         for d in dsts:
             os.makedirs(os.path.dirname(os.path.join(W, d)), exist_ok=True); shutil.copy2(os.path.join(REPO, src), os.path.join(W, d))
-tpl = a.template or os.path.join(REPO, "templates", "systems-template.dot")
-if os.path.exists(tpl): shutil.copy2(tpl, os.path.join(W, "systems-template.dot"))
-else: print("note: MDPI Systems template not found (templates/systems-template.dot); only the .docx tables will fail")
+tpl = a.template or os.path.join(REPO, "templates", "mdpi-template.dot")
+if os.path.exists(tpl): shutil.copy2(tpl, os.path.join(W, "mdpi-template.dot"))
+else: print("note: MDPI Word template not found (templates/mdpi-template.dot); only the .docx tables will fail")
 print(f"{n} code files, {m} data files -> {W}")

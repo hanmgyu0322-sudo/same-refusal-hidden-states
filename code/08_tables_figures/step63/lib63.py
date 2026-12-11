@@ -3,7 +3,7 @@
 import hashlib, json, os, re, zipfile
 import numpy as np, pandas as pd
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
-OUT = "step63"; TPL_SRC = "systems-template.dot"; TPL = f"{OUT}/tmp/template_as_docx.docx"
+OUT = "step63"; TPL_SRC = "mdpi-template.dot"; TPL = f"{OUT}/tmp/template_as_docx.docx"
 DOM_KO = ["도시", "강", "공항", "음악", "영화"]; DOM_EN = ["City", "River", "Airport", "Music", "Movie"]; D2E = dict(zip(DOM_KO, DOM_EN))
 DKEY = {"City": "city", "River": "river", "Airport": "airport", "Music": "music", "Movie": "movie"}
 HANGUL = re.compile(r"[가-힣]")
